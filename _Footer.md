@@ -1,1 +1,1 @@
-description of the problem solution / описание решения задачи
+описание решения задачи
