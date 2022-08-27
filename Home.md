@@ -22,5 +22,5 @@ All of the above checks are easily implemented in transformed coordinates, the c
 
 ### Details
 
-Consider each maze can be represented with central point (x,y), dimension d and its direction. So, rectangle of any maze is ((x-d, y-d), (x+d, y+d)). Direction values - 0,1,2,3 (North,East,South, West)
+Consider each maze can be represented with a central point (x,y), dimension d and its direction. So, rectangle of any maze is ((x-d, y-d), (x+d, y+d)). Direction values: - 0,1,2,3 (North, East, South, West)
 
