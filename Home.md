@@ -24,4 +24,6 @@ All of the above checks are easily implemented in transformed coordinates, the c
 
 Consider each maze can be represented with a central point (x,y), dimension d and its direction. So, rectangle of any maze is ((x-d, y-d), (x+d, y+d)). Direction values: - 0,1,2,3 (North, East, South, West)
 
-To implement required checks we introduce transformed coordinates and two different classes for points with identical structures (to clarify purposes)
+To implement the necessary checks, we introduce transformed coordinates and two different classes for points with the same structure (for clarification purposes)
+
+With transformed coordinates, we can determine, if the point lays on the vertical or horizontal axe of a maze or on its perimeter
