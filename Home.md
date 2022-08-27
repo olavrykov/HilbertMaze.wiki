@@ -19,3 +19,8 @@ Second, we find the path with simple rules:
  d) at the first level we build a path on a perimeter
 
 All of the above checks are easily implemented in transformed coordinates, the complexity of this approach is O(N), where N is the rang of the Hilbert maze.
+
+### Details
+
+Consider each maze can be represented with central point (x,y), dimension d and its direction. So, rectangle of any maze is ((x-d, y-d), (x+d, y+d)). Direction values - 0,1,2,3 (North,East,South, West)
+
