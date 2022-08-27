@@ -30,6 +30,6 @@ With the transformed coordinates, we can easily determine whether a point lies o
 
 As well we can determine if the path exists, considering the limitation of "chained" mazes, and calculate the cost of "way out"
 
-The only values we deal with are axes (x=0 or y=0) and dimension (x=d or x=-d or y=d or y=-d)
+The only values we deal with are: axes (x=0 or y=0) and perimeter (x=d or x=-d or y=d or y=-d)
 
 This is because on every step we build "way out" to place a point on the perimeter of the maze which in turn becomes a point on the axis or on the perimeter of the upper maze
