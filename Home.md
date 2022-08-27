@@ -28,3 +28,4 @@ To implement the necessary checks, we introduce transformed coordinates and two 
 
 With the transformed coordinates, we can easily determine whether a point lies on the vertical or horizontal axis of the maze, or on its perimeter.
 
+As well we can determine if the path exists, considering the limitation of "chained" mazes, and calculate the cost of "way out"
