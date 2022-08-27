@@ -15,4 +15,4 @@ Second, we try to find the path with simple rules:
 
  d) at the first level we build a path on a perimeter
 
-All of the above checks are easily implemented in transformed coordinates, the complexity of this approach is O(N), where N is the level of the Hilbert maze.
+All of the above checks are easily implemented in transformed coordinates, the complexity of this approach is O(N), where N is the rang of the Hilbert maze.
