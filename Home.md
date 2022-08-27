@@ -33,3 +33,5 @@ As well we can determine if the path exists, considering the limitation of "chai
 The only values we deal with are: axes (x=0 or y=0) and perimeter (x=d or x=-d or y=d or y=-d)
 
 This is because on every step we build "way out" to place a point on the perimeter of the maze which in turn becomes a point on the axis or on the perimeter of the upper maze
+
+As mentioned above, the algorithm stops when two points are in the common maze and the path can be found. If the situation doesn't arise till the upper level, we chose the smallest path on the perimeter of the uppermost maze
