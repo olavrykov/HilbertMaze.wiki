@@ -12,4 +12,4 @@ b) if points belong to different quadrants, we build a "way out" to the upper le
 c) if the path exists, it is a solution, else like b)
 d) at the first level we build a path on a perimeter
 
-All checks above can be implemented easily in transformed coordinates, the complexity of the given approach is O(N), where N is the level of the Hilbert Maze
+All of the above checks are easily implemented in transformed coordinates, the complexity of this approach is O(N), where N is the level of the Hilbert maze.
