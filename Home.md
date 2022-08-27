@@ -2,7 +2,7 @@ Welcome to the HilbertMaze wiki!
 
 ### English version
 
-You can find [another solution](https://app.codility.com/demo/results/training9WWFXU-EWC/) as well and, [take a look at wikipedia]()
+You can find [another solution](https://app.codility.com/demo/results/training9WWFXU-EWC/) as well and, but take a look at [codility](https://app.codility.com/programmers/trainings/2/hilbert_maze/)
 
 The solution algorithm consists of two steps
 
