@@ -29,3 +29,7 @@ To implement the necessary checks, we introduce transformed coordinates and two 
 With the transformed coordinates, we can easily determine whether a point lies on the vertical or horizontal axis of the maze, or on its perimeter.
 
 As well we can determine if the path exists, considering the limitation of "chained" mazes, and calculate the cost of "way out"
+
+The only values we deal with are axes (x=0 or y=0) and dimension (x=d or x=-d or y=d or y=-d)
+
+This is because on every step we build "way out" to place a point on the perimeter of the maze which in turn becomes a point on the axis or on the perimeter of the upper maze
