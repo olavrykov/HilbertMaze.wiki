@@ -12,7 +12,7 @@ Second, we try to find the path with simple rules:
 
  b) if points belong to different quadrants, we build a "way out" to the upper level for both points
 
- c) if the path exists, it is a solution, else like b)
+ c) if the path exists, the answer is found, else do like at point b)
 
  d) at the first level we build a path on a perimeter
 
