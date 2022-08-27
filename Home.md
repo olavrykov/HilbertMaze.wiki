@@ -2,4 +2,6 @@ Welcome to the HilbertMaze wiki!
 
 ### English version
 
-Algorithm consists of two steps
+The solution algorithm consists of two steps
+
+First, we recognize the positions of two starting points in terms of quadrants
