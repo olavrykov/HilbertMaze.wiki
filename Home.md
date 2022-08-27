@@ -2,6 +2,8 @@ Welcome to the HilbertMaze wiki!
 
 ### English version
 
+You can find [another solution](https://app.codility.com/demo/results/training9WWFXU-EWC/) as well
+
 The solution algorithm consists of two steps
 
 First, we recognize the positions of two starting points in terms of quadrants
