@@ -26,4 +26,5 @@ Consider each maze can be represented with a central point (x,y), dimension d an
 
 To implement the necessary checks, we introduce transformed coordinates and two different classes for points with the same structure (for clarification purposes)
 
-With the transformed coordinates, we can determine whether a point lies on the vertical or horizontal axis of the maze, or on its perimeter.
+With the transformed coordinates, we can easily determine whether a point lies on the vertical or horizontal axis of the maze, or on its perimeter.
+
